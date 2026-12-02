@@ -37,19 +37,25 @@ web/favicon.ico ....... 網站圖示
 1) 本機預覽：直接開啟 static_html\index.html
 2) 上傳：把 static_html 內的所有檔案上傳到網站根目錄即可
 3) 本機伺服器預覽（可選）：
-   cd C:\bj20230711\static_html
+   cd C:\htmlbj20230711\static_html
    python -m http.server 8080
    然後瀏覽 http://localhost:8080/
 
 已發佈的線上測試站（Cloudflare Pages）
 ----------------------------------------------------------------
+Cloudflare 帳號：jim@bonjet.com's Account (7b3e0652...69801c)
 專案名稱：bonjet-static
-網址：https://bonjet-static.pages.dev
+網址：https://bonjet-static-4nz.pages.dev
 更新方法：修改 static_html 內容後，執行
-   bash C:\bj20230711\deploy-to-cloudflare.sh
-（wrangler 已安裝在 C:\bj20230711\tools\wrangler，登入憑證已存在 ~/.wrangler，
-  不需要再授權；若要改用其他 Cloudflare 帳號執行 wrangler login 即可）
+   bash C:\htmlbj20230711\deploy-to-cloudflare.sh
+（wrangler 已安裝在 C:\htmlbj20230711\tools\wrangler，登入憑證已存在，
+  不需要再授權；執行 wrangler login 可切換帳號）
 自訂網域：到 Cloudflare Dashboard → Workers & Pages → bonjet-static → Custom domains 加入
+
+GitHub 備份
+----------------------------------------------------------------
+https://github.com/dominicbarros825-ai/bonjet-static （main 分支，2,090 個檔案）
+
 
 備註
 ----------------------------------------------------------------
