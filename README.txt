@@ -54,7 +54,7 @@ Cloudflare 帳號：jim@bonjet.com's Account (7b3e0652...69801c)
 
 GitHub 備份
 ----------------------------------------------------------------
-https://github.com/dominicbarros825-ai/bonjet-static （main 分支，2,090 個檔案）
+https://github.com/bonjettst/bonjet-static （main 分支，2,092 個檔案）
 
 
 備註
