@@ -1,0 +1,38 @@
+# Bonjet static site - Apache configuration (optional)
+# 只在使用 Apache 主機時才需要，Nginx / Cloudflare Pages 會忽略此檔
+
+# 目錄首頁
+DirectoryIndex index.html
+
+# 自訂 404
+ErrorDocument 404 /404.html
+
+# 預設字元集與 MIME
+AddDefaultCharset UTF-8
+AddType font/woff  .woff
+AddType font/woff2 .woff2
+AddType image/svg+xml .svg
+
+# 壓縮（若主機支援 mod_deflate）
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript application/json image/svg+xml
+</IfModule>
+
+# 快取（若主機支援 mod_expires）
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/css "access plus 7 days"
+  ExpiresByType application/javascript "access plus 7 days"
+  ExpiresByType image/jpeg "access plus 30 days"
+  ExpiresByType image/png "access plus 30 days"
+  ExpiresByType image/gif "access plus 30 days"
+  ExpiresByType image/svg+xml "access plus 30 days"
+  ExpiresByType text/html "access plus 0 seconds"
+</IfModule>
+
+# 強制 HTTPS（確定已安裝 SSL 憑證後再取消註解）
+# <IfModule mod_rewrite.c>
+#   RewriteEngine On
+#   RewriteCond %{HTTPS} !=on
+#   RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+# </IfModule>
